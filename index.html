@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Calculator</title>
+
+    <style>
+        body {
+            background-color: rgb(235, 225, 235);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 220px;
+        }
+
+        .Calculator {
+            background: white;
+            padding: 15px;
+            border-radius: 20px;
+            border: 4px solid #585058;
+            max-width: 350px;
+        }
+
+        .btn {
+            height: 50px;
+            width: 50px;
+            margin: 2px;
+            background-color: rgb(228, 237, 237);
+            border: 1px solid #514551;
+        }
+
+        .btn:hover {
+            background-color: #91c3d3;
+        }
+
+        .form {
+            height: 60px;
+            width: 226px;
+            margin: 2px;
+            text-align: right;
+            background-color: #eceef1;
+        }
+    </style>
+
+    <script>
+        function buttonfunction(val) {
+            form.display.value += val;
+        }
+
+        function equal() {
+            form.display.value = eval(form.display.value);
+        }
+
+        function clearScreen() {
+            form.display.value = "";
+        }
+    </script>
+</head>
+
+<body>
+    <div align="center" class="Calculator">
+        <form name="form">
+
+            <input name="display" type="text" class="form form-control" value="" placeholder="0">
+            <div>
+                <button type="button" class="btn btn-outline-primary" value="1"
+                    onclick="buttonfunction(this.value)">1</button>
+                <button type="button" class="btn btn-outline-primary" value="2"
+                    onclick="buttonfunction(this.value)">2</button>
+                <button type="button" class="btn btn-outline-primary" value="3"
+                    onclick="buttonfunction(this.value)">3</button>
+                <button type="button" class="btn btn-outline-primary" value="+"
+                    onclick="buttonfunction(this.value)">+</button>
+                <br>
+                <button type="button" class="btn btn-outline-primary" value="4"
+                    onclick="buttonfunction(this.value)">4</button>
+                <button type="button" class="btn btn-outline-primary" value="5"
+                    onclick="buttonfunction(this.value)">5</button>
+                <button type="button" class="btn btn-outline-primary" value="6"
+                    onclick="buttonfunction(this.value)">6</button>
+                <button type="button" class="btn btn-outline-primary" value="-"
+                    onclick="buttonfunction(this.value)">-</button>
+                <br>
+                <button type="button" class="btn btn-outline-primary" value="7"
+                    onclick="buttonfunction(this.value)">7</button>
+                <button type="button" class="btn btn-outline-primary" value="8"
+                    onclick="buttonfunction(this.value)">8</button>
+                <button type="button" class="btn btn-outline-primary" value="9"
+                    onclick="buttonfunction(this.value)">9</button>
+                <button type="button" class="btn btn-outline-primary" value="*"
+                    onclick="buttonfunction(this.value)">*</button>
+                <br>
+                <button type="button" class="btn btn-outline-primary" onclick="equal()">=</button>
+                <button type="button" class="btn btn-outline-primary" onclick="clearScreen()">C</button>
+                <button type="button" class="btn btn-outline-primary" value="0"
+                    onclick="buttonfunction(this.value)">0</button>
+                <button type="button" class="btn btn-outline-primary" value="/"
+                    onclick="buttonfunction(this.value)">/</button>
+                <br>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
